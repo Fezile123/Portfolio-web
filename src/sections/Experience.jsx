@@ -15,7 +15,7 @@ const EXPERIENCE = [
     type: "Internship",
     logo: capacitiLogo,
     period: "Apr 2026 – Present",
-    duration: "7 Months",
+    duration: "9 Months",
     location: "Johannesburg, Gauteng, South Africa",
 
     responsibilities: [
